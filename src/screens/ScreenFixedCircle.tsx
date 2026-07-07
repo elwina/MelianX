@@ -31,7 +31,6 @@ export default function ScreenFixedCircle({
 
   useEffect(() => {
     (async () => {
-      console.log('[ScreenFixedCircle] draw effect, wasmReady=',wasmReady,', wasmRef=',wasmRef.current);
       if (!wasmRef.current) return;
 
       const { wave, instense } = getWaveInstense(lightConfig.type, lightConfig.filter);
