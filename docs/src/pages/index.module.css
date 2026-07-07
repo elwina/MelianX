@@ -1,0 +1,95 @@
+.heroBanner {
+  padding: 4rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  color: white;
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroBanner h1 {
+  font-size: 3.5rem;
+  margin-bottom: 0.8rem;
+  letter-spacing: 0.05em;
+}
+
+.tagline {
+  font-size: 2.2rem;
+  font-weight: 300;
+  margin-bottom: 0.8rem;
+  letter-spacing: 0.15em;
+  opacity: 0.95;
+}
+
+.aiSubtitle {
+  font-size: 1.1rem;
+  font-weight: 400;
+  margin-bottom: 2.5rem;
+  opacity: 0.75;
+  letter-spacing: 0.05em;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.heroBtn {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: white;
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  backdrop-filter: blur(4px);
+  letter-spacing: 0.05em;
+}
+
+.heroBtn:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: white;
+  color: white;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.heroBtnPrimary {
+  background: rgba(255, 255, 255, 0.95);
+  color: #8b0fa4;
+  border-color: white;
+}
+
+.heroBtnPrimary:hover {
+  background: white;
+  color: #6e0c82;
+  box-shadow: 0 4px 20px rgba(255, 255, 255, 0.3);
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 2rem;
+  }
+
+  .heroBanner h1 {
+    font-size: 2.2rem;
+  }
+
+  .tagline {
+    font-size: 1.5rem;
+  }
+
+  .aiSubtitle {
+    font-size: 0.95rem;
+  }
+}

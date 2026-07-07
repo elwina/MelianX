@@ -1,0 +1,191 @@
+.pageWrapper {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 2rem 0 1.5rem;
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 1rem;
+}
+
+.name {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.gradientText {
+  display: inline-block;
+  background: linear-gradient(90deg, #8b0fa4 0%, #22c55e 25%, #eab308 50%, #f97316 75%, #b10a29 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tagline {
+  font-size: 1.05rem;
+  color: #888;
+  margin: 0.3rem 0;
+}
+
+.version {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin: 0.2rem 0 0;
+}
+
+/* Section spacing */
+.section {
+  text-align: center;
+  margin: 1rem 0 1.5rem;
+}
+
+.githubLink {
+  display: inline-block;
+  font-size: 1rem;
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.githubLink:hover {
+  opacity: 0.7;
+  text-decoration: none;
+}
+
+/* Info card */
+.infoCard {
+  background: var(--ifm-card-background-color);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.cardTitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  color: var(--ifm-color-primary);
+}
+
+/* Info rows */
+.infoRow {
+  display: flex;
+  align-items: center;
+  padding: 0.4rem 0;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.label {
+  flex-shrink: 0;
+  width: 5.5rem;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.value {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ghIcon {
+  display: inline-flex;
+  align-items: center;
+  color: #666;
+  transition: color 0.2s;
+}
+
+.ghIcon:hover {
+  color: var(--ifm-color-primary);
+}
+
+/* Copy button */
+.copyBtn {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--ifm-color-primary-light);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ifm-color-primary);
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-left: 0.5rem;
+}
+
+.copyBtn:hover {
+  background: var(--ifm-color-primary);
+  color: white;
+}
+
+/* Honor items */
+.honorItem {
+  padding: 0.5rem 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Citation box */
+.citationBox {
+  position: relative;
+  background: var(--ifm-background-surface-color, #f8f8f8);
+  border-radius: 8px;
+  padding: 1rem 1rem 1rem;
+  font-size: 0.85rem;
+}
+
+.citationLabel {
+  font-size: 0.8rem;
+  color: #999;
+  margin-bottom: 0.3rem;
+}
+
+.citationText {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  margin: 0;
+  padding-right: 3rem;
+  color: var(--ifm-font-color-base);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.footer p {
+  margin: 0.2rem 0;
+}
+
+/* Dark mode */
+[data-theme='dark'] .tagline,
+[data-theme='dark'] .version {
+  color: #aaa;
+}
+
+[data-theme='dark'] .label {
+  color: #aaa;
+}
+
+[data-theme='dark'] .infoCard {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}

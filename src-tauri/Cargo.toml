@@ -1,0 +1,20 @@
+[package]
+name = "melianx"
+version = "3.0.0"
+description = "波动光学演示系统 MelianX"
+authors = ["Elwina Vardal"]
+edition = "2021"
+rust-version = "1.70"
+
+[lib]
+name = "melianx_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]

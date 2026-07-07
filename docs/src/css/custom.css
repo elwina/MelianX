@@ -1,0 +1,43 @@
+@import url('https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css');
+
+:root {
+  --ifm-color-primary: #8b0fa4;
+  --ifm-color-primary-dark: #7d0e94;
+  --ifm-color-primary-darker: #760d8b;
+  --ifm-color-primary-darkest: #610b73;
+  --ifm-color-primary-light: #9910b4;
+  --ifm-color-primary-lighter: #a011bd;
+  --ifm-color-primary-lightest: #b424cc;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  font-family: "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+}
+
+.navbar__link {
+  font-size: 19.2px;
+}
+
+
+[data-theme='dark'] {
+  --ifm-color-primary: #8b0fa4;
+  --ifm-color-primary-dark: #7d0e94;
+  --ifm-color-primary-darker: #760d8b;
+  --ifm-color-primary-darkest: #610b73;
+  --ifm-color-primary-light: #9910b4;
+  --ifm-color-primary-lighter: #a011bd;
+  --ifm-color-primary-lightest: #b424cc;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+html[data-theme='dark'] .hero.hero--primary {
+  background-color: #8b0fa4 !important;
+  color: #fff !important;
+}
+
+html[data-theme='dark'] .hero.hero--primary .hero__title,
+html[data-theme='dark'] .hero.hero--primary .hero__subtitle,
+html[data-theme='dark'] .hero.hero--primary p,
+html[data-theme='dark'] .hero.hero--primary a.button--secondary {
+  color: #fff !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}

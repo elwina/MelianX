@@ -1,0 +1,50 @@
+.heroBanner {
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.features {
+  padding: 1rem 0;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.heroBtn {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: white;
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  backdrop-filter: blur(4px);
+  letter-spacing: 0.05em;
+}
+
+.heroBtn:hover {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: white;
+  color: white;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.featureSvg {
+  height: 200px;
+  width: 200px;
+  background-color: white;
+  border-radius: 30%;
+}
+
+.icons {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  align-items: center;
+  width: 100%;
+}
