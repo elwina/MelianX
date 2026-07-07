@@ -14,13 +14,13 @@ const qqGroupUrl = 'https://qun.qq.com/universal-share/share?ac=1&authKey=MQlPFD
 const config = {
   title: '波动光学演示系统 MelianX',
   tagline: '"见"所未见',
-  favicon: 'img/logo.svg',
+  favicon: 'img/icon.png',
 
   url: staticSite[buildFor],
   baseUrl: staticSiteBase[buildFor],
 
   organizationName: 'elwina',
-  projectName: 'melian',
+  projectName: 'MelianX',
 
   onBrokenLinks: 'throw',
 
@@ -98,7 +98,7 @@ const config = {
             position: 'right',
           },
           {
-            href: 'https://github.com/elwina/melian',
+            href: 'https://github.com/elwina/MelianX',
             label: 'GitHub',
             position: 'right',
           },

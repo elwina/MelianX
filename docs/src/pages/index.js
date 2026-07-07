@@ -8,6 +8,9 @@ import styles from './index.module.css';
 import ForTeacher from '@site/src/components/ForTeacher';
 import Create from '@site/src/components/Create';
 import Free from '@site/src/components/Free';
+import pkg from '../../../package.json';
+
+const downloadUrl = `https://cdn.jsdelivr.net/gh/elwina/MelianX@main/release/MelianX-v${pkg.version}.exe`;
 
 function HomepageHeader() {
   const { siteConfig } = useDocusaurusContext();
@@ -35,12 +38,15 @@ function HomepageHeader() {
           >
             网页版体验
           </Link>
+          <Link className={styles.heroBtn} to={downloadUrl}>
+            桌面版下载
+          </Link>
           <Link className={styles.heroBtn} to="/docs/guide/getting-started">
             阅读文档
           </Link>
-          <Link className={styles.heroBtn} to="#qrcode">
+          <a className={styles.heroBtn} href="#qrcode">
             加入QQ群
-          </Link>
+          </a>
         </div>
       </div>
     </header>
