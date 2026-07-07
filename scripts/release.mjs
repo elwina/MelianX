@@ -4,11 +4,11 @@
  * Usage: node scripts/release.mjs
  *
  * Prerequisite: run `npm run build:tauri` first, or this script will build for you.
- * Output: release/MelianX-v{version}.exe
+ * Output: release/MelianX-v{version}.exe + release/MelianX-v{version}.zip
  */
 
 import { execSync } from 'node:child_process';
-import { copyFileSync, mkdirSync, existsSync, readFileSync, readdirSync } from 'node:fs';
+import { copyFileSync, mkdirSync, existsSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -48,4 +48,17 @@ if (!existsSync(outputDir)) mkdirSync(outputDir);
 const destExe = join(outputDir, outputName);
 copyFileSync(srcExe, destExe);
 
-console.log(`\n🎉 Build complete! -> release/${outputName}`);
+// ── Step 3: Create zip (jsDelivr blocks .exe, allows .zip) ────────────
+
+const zipName = `${productName}-v${version}.zip`;
+const destZip = join(outputDir, zipName);
+console.log(`📦 Creating ${zipName}...`);
+try {
+  execSync(`tar -a -cf "${destZip}" -C "${outputDir}" "${outputName}"`, { cwd: projectRoot });
+} catch {
+  console.error('❌ Zip creation failed (tar not available). Install 7-Zip or skip.');
+}
+
+console.log(`\n🎉 Build complete!`);
+console.log(`   release/${outputName}`);
+if (existsSync(destZip)) console.log(`   release/${zipName}`);

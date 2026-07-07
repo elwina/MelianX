@@ -10,7 +10,7 @@ import Create from '@site/src/components/Create';
 import Free from '@site/src/components/Free';
 import pkg from '../../../package.json';
 
-const downloadUrl = `https://cdn.jsdelivr.net/gh/elwina/MelianX@main/release/MelianX-v${pkg.version}.exe`;
+const downloadUrl = `https://cdn.jsdelivr.net/gh/elwina/MelianX@main/release/MelianX-v${pkg.version}.zip`;
 
 function HomepageHeader() {
   const { siteConfig } = useDocusaurusContext();
